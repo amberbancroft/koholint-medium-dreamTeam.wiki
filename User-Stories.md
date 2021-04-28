@@ -61,3 +61,55 @@ secure.
 			
 ### Deleting Stories
 * As a logged in user, I want to be able to delete my Stories by clicking a Delete button associated with the story anywhere that Story appears
+
+
+## Commenting on Stories
+
+### Create Comments
+* As a logged in user, I want to be able to comment on new Stories.
+	* When I’m on the /new-story page:
+		* I can write and submit a comment on a Story
+			* So that I can share my opinions on stories
+### Viewing Comments
+* As a logged in or logged out user, I want to be able to view all comments
+	* When I’m on the / (root path) page:
+		
+* When I’m on the /(story) page:
+	* I can scroll to the bottom of the page and click a comments icon
+    	* So that I can view comments other users made on the story
+
+### Updating Comments
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with a story I commented on.
+	* When I’m on the /stories/comments, /stories/:id/comments, or /users/:id/stories/comments pages:
+		* I can click “Edit” to make permanent changes to my comments on stories
+			* So that I can fix any errors I make in my comments
+### Deleting Comments
+	* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment I made on a specific story
+
+### Liking Stories
+* As a logged in or logged out user, I want to be able to view the amount of likes a story has
+* When I’m on the bottom of a page of a story:
+	* I can scroll to the bottom of the page
+		*So that I can view the amount of likes the story has
+			
+* As a logged in user, I want to be able to like stories
+	* When I’m on the page of a story
+		* I can scroll to the bottom of the page
+			* So that I can press a button to like the story
+### Following Users
+* As a logged in or logged out user, I want to be able to view the amount of followers a user has
+	* When I’m on the top of a user’s profile page:
+		* I can view the amount of followers the user has
+			
+* As a logged in user, I want to be able to follow other users
+	* When I’m on the top of a user’s profile page:
+		* I can press the follow button
+			* So that I can follow another user
+
+* As a logged in user, I want to be view my followers
+	* When I’m on my own /(username)/about page
+		* I can view the amount of followers I have
+	* When I click the “following” hyperlink
+		* I will be redirected to the /(username)/following page
+			* Where I can see the list of the users I follow
+			* Where I can also choose to unfollow users that I am currently following
