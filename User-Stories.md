@@ -84,7 +84,7 @@ secure.
 		* I can click “Edit” to make permanent changes to my comments on stories
 			* So that I can fix any errors I make in my comments
 ### Deleting Comments
-	* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment I made on a specific story
+* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment I made on a specific story
 
 ### Liking Stories
 * As a logged in or logged out user, I want to be able to view the amount of likes a story has
