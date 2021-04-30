@@ -10,7 +10,7 @@ This page displays a log-in form
 This page displays a signup form.
 
 ### Sign up page
-* ```Get /signup```
+* ```GET /signup```
 * ```POST /signup```
 
 
@@ -24,8 +24,8 @@ This page displays all the stories a logged in user has posted, as well as a nav
 
 ## ```/stories/:storyId/edit```
 This page will display an existing story a user has written as a form that they can make edits to and submit.
-* GET ```/stories/:storyId```
-* PUT ```/stories/:storyId/edit```
+*  ```GET /stories/:storyId```
+*  ```PUT /stories/:storyId/edit```
 
 ## ```/story-new```
 This page displays a form with which a logged in user can post a new Story, as well as a navigation bar with login/signup or logout buttons
