@@ -44,3 +44,6 @@ This page displays individual Stories with associated comments and likes, as wel
 # /user/:id
 This page displays an individual’s user profile page.
 * ```GET /user/:id```
+* ```POST /user/:id/follow```
+* ```DELETE /user/:id/follow```
+
