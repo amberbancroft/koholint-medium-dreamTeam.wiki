@@ -35,7 +35,7 @@ This page displays a form with which a logged in user can post a new Story, as w
 ## ```/:storyId```
 This page displays individual Stories with associated comments and likes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Story, this page also displays an update and delete button. Logged in users can like the story and comments on this page, and can also post comments. The logged in owners of those comments can update or delete them.
 * ```GET /:storyId```
-* ```DELETE /storyId```
+* ```DELETE /:storyId```
 * ```POST /:storyId/likes```
 * ```DELETE/:storyId/likes```
 * ```POST /:storyId/comments```
