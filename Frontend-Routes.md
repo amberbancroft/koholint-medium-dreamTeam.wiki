@@ -15,7 +15,7 @@ This page displays a signup form.
 
 
 ## ```/```
-This page displays the ten most recent Stories as well as a navigation bar with login/signup or logout buttons. Each story has an update and delete button if it belongs to the currently logged in user. Logged in users can like the story on this page.
+This page displays the ten most recent Stories as well as a navigation bar with login/signup or logout buttons.
 * ```GET /```
 
 ## ```/stories```
