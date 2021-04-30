@@ -15,18 +15,27 @@ This page displays a signup form.
 
 
 ## ```/```
-This page displays the ten most recent Stories as well as a navigation bar with login/signup or logout buttons.
+This page displays the ten most recent Stories as well as a navigation bar with login/signup or logout buttons. 
 * ```GET /```
 
 ## ```/stories```
+This page displays all the stories a logged in user has posted, as well as a navigation bar with login/signup or logout buttons. There will also be buttons on the page that allow us to create, edit, delete, and submit stories.
+* ```GET /stories```
+* ```GET /stories/:storyId/edit```
+* ```DELETE /stories/:storyId```
+## ```/stories/:storyId/edit```
+This page will display an existing story a user has written as a form that they can make edits to and submit.
+* PUT ```/stories/:storyId/edit```
+
+## ```/stories/new```
 This page displays a form with which a logged in user can post a new Story, as well as a navigation bar with login/signup or logout buttons
-* ```POST /stories```
+* ```POST /stories/new```
 
 
-## ```/stories/:id```
+## ```/:storyId```
 This page displays individual Stories with associated comments and likes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Story, this page also displays an update and delete button. Logged in users can like the story and comments on this page, and can also post comments. The logged in owners of those comments can update or delete them.
-* ```GET /stories/:id```
-* ```POST /stories/:id/likes```
-* ```DELETE/stories/:id/likes```
-* ```POST /stories/:id/comments```
-* ```DELETE /stories/:id/comments```
+* ```GET /:storyId```
+* ```POST /:storyId/likes```
+* ```DELETE/:storyId/likes```
+* ```POST /:storyId/comments```
+* ```DELETE /:storyId/comments```
