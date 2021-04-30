@@ -1,4 +1,5 @@
 Users
+
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
@@ -10,6 +11,7 @@ Users
 *index on email, unique: true
 
 Comments
+
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
@@ -20,9 +22,11 @@ Comments
 |updated_at|timestamp|not null|
 
 *userId references users table
+
 *storyId references stories table
 
 Stories
+
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
@@ -34,6 +38,7 @@ Stories
 *userId references users table
 
 Follows
+
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
@@ -43,9 +48,11 @@ Follows
 |updated_at|timestamp|not null|
 
 *followerId references users table
+
 *followedId references users table
 
 Likes
+
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
@@ -53,6 +60,7 @@ Likes
 |storyId| integer|not null, unique|
 
 *userId references users table
+
 *storyId references stories table
 
 
