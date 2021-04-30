@@ -8,7 +8,7 @@ Users
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 
-*index on email, unique: true
+* index on email, unique: true
 
 Comments
 
@@ -21,9 +21,9 @@ Comments
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 
-*userId references users table
+* userId references users table
 
-*storyId references stories table
+* storyId references stories table
 
 Stories
 
@@ -35,7 +35,7 @@ Stories
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 
-*userId references users table
+* userId references users table
 
 Follows
 
@@ -47,9 +47,9 @@ Follows
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 
-*followerId references users table
+* followerId references users table
 
-*followedId references users table
+* followedId references users table
 
 Likes
 
@@ -59,9 +59,9 @@ Likes
 |userId| integer|not null, unique|
 |storyId| integer|not null, unique|
 
-*userId references users table
+* userId references users table
 
-*storyId references stories table
+* storyId references stories table
 
 
 
