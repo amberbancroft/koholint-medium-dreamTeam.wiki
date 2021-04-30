@@ -7,6 +7,8 @@ Users
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 
+*index on email, unique: true
+
 Comments
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -17,6 +19,9 @@ Comments
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 
+*userId references users table
+*storyId references stories table
+
 Stories
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -25,6 +30,8 @@ Stories
 |userId|varchar|not null, unique|
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
+
+*userId references users table
 
 Follows
 | column name | data type | details |
@@ -35,6 +42,9 @@ Follows
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 
+*followerId references users table
+*followedId references users table
+
 Likes
 | column name | data type | details |
 |-------------|-----------|---------|
@@ -42,6 +52,8 @@ Likes
 |userId| integer|not null, unique|
 |storyId| integer|not null, unique|
 
+*userId references users table
+*storyId references stories table
 
 
 
