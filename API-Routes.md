@@ -11,9 +11,8 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Likes
 * A logged in user can like or unlike a Story or comment with visible confirmation without causing a refresh/redirect.
 	* ```POST /api/stories/:id/likes```
-	* ```POST /api/comments/:id/likes```
 	* ```DELETE /api/stories/:id/likes```
-	* ```DELETE /api/comments/:id/likes```
+
 
 ### Followers
 * A logged in user may follow or unfollow one other user at a time
