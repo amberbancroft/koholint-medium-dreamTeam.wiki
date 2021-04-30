@@ -41,7 +41,7 @@ This page displays individual Stories with associated comments and likes, as wel
 * ```POST /:storyId/comments```
 * ```DELETE /:storyId/comments/:commentId```
 
-# /user/:id
+# ```/user/:id```
 This page displays an individual’s user profile page.
 * ```GET /user/:id```
 * ```POST /user/:id/follow```
