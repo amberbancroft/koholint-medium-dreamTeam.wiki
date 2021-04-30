@@ -17,6 +17,5 @@ This web app uses the following API routes to dynamically update the page to cre
 ### Followers
 * A logged in user may follow or unfollow one other user at a time
 	* ```POST /api/user/:id/follow```
-	* ```PATCH /api/user/:id/follow```
-	* ```POST /api/stories/:id```
-	* ```PATCH /api/stories/:id```
+	* ```DELETE /api/user/:id/follow```
+
