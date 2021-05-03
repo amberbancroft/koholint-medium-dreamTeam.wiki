@@ -3,10 +3,13 @@ Users
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
+|email|varchar|not null, unique|
 |userName| varchar|not null, unique|
-|email|varchar|not null, indexed, unique|
+|firstName|varchar|non-null|
+|lasttName|varchar|non-null|
+|hashedPassword|varchar|non-null|
 |created_at|timestamp|not null|
-|updated_at|timestamp|not null|
+|updated_at|timestamp|not null, binary string|
 
 * index on email, unique: true
 
