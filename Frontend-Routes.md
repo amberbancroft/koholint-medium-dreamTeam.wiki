@@ -25,7 +25,7 @@ This page displays all the stories a logged in user has posted, as well as a nav
 ## ```/:storyId/edit```
 This page will display an existing story a user has written as a form that they can make edits to and submit.
 *  ```GET /:storyId/edit```
-*  ```PUT /:storyId/edit```
+*  ```POST /:storyId/edit```
 
 ## ```/story-new```
 This page displays a form with which a logged in user can post a new Story, as well as a navigation bar with login/signup or logout buttons
