@@ -5,13 +5,11 @@ Users
 | id | integer|not null, primary key|
 |email|varchar|not null, unique|
 |userName| varchar|not null, unique|
-|firstName|varchar|non-null|
-|lasttName|varchar|non-null|
-|hashedPassword|varchar|non-null|
+|firstName|varchar|not null|
+|lasttName|varchar|not null|
+|hashedPassword|varchar|not null, binary string|
 |created_at|timestamp|not null|
-|updated_at|timestamp|not null, binary string|
-
-* index on email, unique: true
+|updated_at|timestamp|not null|
 
 Comments
 
@@ -33,8 +31,9 @@ Stories
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer|not null, primary key|
-|content| varchar|not null|
-|userId|varchar|not null, unique|
+|title| varchar|not null, unique|
+|content| text|not null,unique|
+|userId|integer|not null, unique|
 |created_at|timestamp|not null|
 |updated_at|timestamp|not null|
 
