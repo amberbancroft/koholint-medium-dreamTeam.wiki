@@ -3,7 +3,7 @@
 
 # MVP List
 
-SITENAME, a Medium clone, is a website for users to write articles about their personal hobbies
+Avocati, a Medium clone, is a website for users to write articles about their personal hobbies
 
 ## 1. New account creation, log in, log out, and guest/demo login 
 * Users can sign up, log in, and log out
