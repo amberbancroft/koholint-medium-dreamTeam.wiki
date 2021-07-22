@@ -1,1 +1,1 @@
-Welcome to the koholint-medium-dreamTeam wiki!
+Welcome to the Avocati, a social web application for users to openly express their ideas or share their experiences with a general audience over a vast amount of categories.
